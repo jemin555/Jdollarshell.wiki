@@ -19,7 +19,7 @@ Major advantages  of  JDollarshell-cdollar
 J$shell-cdollar
 ==============
 J$shell-cdollar is  the  editor  invented in C# by  wilmix jemin j.This  is  focused
-for  compiling and   running  .cdollar files.
+for  compiling and   running  .cdollar files.This Editor screenshot  is  given below..
 
 ![JDollarshell-Cdollar Editor](https://ea26469f-a-62cb3a1a-s-sites.googlegroups.com/site/wilmixfastmanagementlifecycle/home/JDollar-cshell.png?attachauth=ANoY7cpkJWwAPQL4lqfkJ-OJ1Iy-fahBqQiaJt3Dgvn5tDEpViIFkIs5H5kUssVwS99h9VIs-wjSVuGKX7IiI9lBpi41B3Djjs15NTSgSwehiGnsqHeOxQyh-IPAOFXPf-6J8FlGm2wl9mV7aCtSXysOcnvgykJ3YXOseBUNYPTYGYcCSJ3zVr81iBBcsi0832Xy5Nomx-5q1WemM_cSlf1lut7fyN92V6DUITy7d5sELihZzjlwP08RmkhcYy2sou36eAH7gcqW&attredirects=0)
 SYNTAX for J$Shell 
