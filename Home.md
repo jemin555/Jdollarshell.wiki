@@ -16,10 +16,18 @@ Major advantages  of  JDollarshell-cdollar
 =>It is used  for billing, datastructures creation and used  for forms creation
 =>used  with wnosql db.
 
+
+J$shell
+======
+J$shell is  the  editor  invented in C# by  wilmix jemin j.This  is  focused
+for  compiling and   running  .j$shell files, prevent code stealing,prototype.This CWE Editor screenshot  is  given below..
+
+https://ea26469f-a-62cb3a1a-s-sites.googlegroups.com/site/wilmixfastmanagementlifecycle/home/JDollar-cshell1.png?attachauth=ANoY7coNF03uKp6qyTkLWj-NGgodGYYKVwsl1pZ9qpGZfZMdpG5M9PU79gy9HeAg6rIvTJd_1rfYknPEnz7tOPISIkXSkBuyWiynm-qdmaCvyuEUN9PWMbAAt5S9vvOrzbduox7e64vRB1WNtQ_gzaKfSvVEACf8AgedZAqnRCRjFpTiI3-fByGo8gmWQ3IWgcWYvB271UEoISQiHvfr3MLtzmEhEXPCEkjSRnfzfjtxa1rpO9ClI7qR4X043pa0BIROEpYy8Ofv&attredirects=0
+
 J$shell-cdollar
 ==============
 J$shell-cdollar is  the  editor  invented in C# by  wilmix jemin j.This  is  focused
-for  compiling and   running  .cdollar files.This Editor screenshot  is  given below..
+for  compiling and   running  .cdollar files.This CWE Editor screenshot  is  given below..
 
 ![JDollarshell-Cdollar Editor](https://ea26469f-a-62cb3a1a-s-sites.googlegroups.com/site/wilmixfastmanagementlifecycle/home/JDollar-cshell.png?attachauth=ANoY7cpkJWwAPQL4lqfkJ-OJ1Iy-fahBqQiaJt3Dgvn5tDEpViIFkIs5H5kUssVwS99h9VIs-wjSVuGKX7IiI9lBpi41B3Djjs15NTSgSwehiGnsqHeOxQyh-IPAOFXPf-6J8FlGm2wl9mV7aCtSXysOcnvgykJ3YXOseBUNYPTYGYcCSJ3zVr81iBBcsi0832Xy5Nomx-5q1WemM_cSlf1lut7fyN92V6DUITy7d5sELihZzjlwP08RmkhcYy2sou36eAH7gcqW&attredirects=0)
 SYNTAX for J$Shell 
