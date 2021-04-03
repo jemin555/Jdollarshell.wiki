@@ -17,12 +17,12 @@ Major advantages  of  JDollarshell-cdollar
 =>used  with wnosql db.
 
 
-J$shell
-======
-J$shell is  the  editor  invented in C# by  wilmix jemin j.This  is  focused
+J$shell-CWE-Editor
+===================
+J$shell-CWE is  the  editor  invented in C# by  wilmix jemin j.This  is  focused
 for  compiling and   running  .j$shell files, prevent code stealing,prototype.This CWE Editor screenshot  is  given below..
 
-https://ea26469f-a-62cb3a1a-s-sites.googlegroups.com/site/wilmixfastmanagementlifecycle/home/JDollar-cshell1.png?attachauth=ANoY7coNF03uKp6qyTkLWj-NGgodGYYKVwsl1pZ9qpGZfZMdpG5M9PU79gy9HeAg6rIvTJd_1rfYknPEnz7tOPISIkXSkBuyWiynm-qdmaCvyuEUN9PWMbAAt5S9vvOrzbduox7e64vRB1WNtQ_gzaKfSvVEACf8AgedZAqnRCRjFpTiI3-fByGo8gmWQ3IWgcWYvB271UEoISQiHvfr3MLtzmEhEXPCEkjSRnfzfjtxa1rpO9ClI7qR4X043pa0BIROEpYy8Ofv&attredirects=0
+![JDollarshell-CWE Editor](https://ea26469f-a-62cb3a1a-s-sites.googlegroups.com/site/wilmixfastmanagementlifecycle/home/JDollar-cshell1.png?attachauth=ANoY7cqHcsL0cPXifUWBh_72E9JvaTC_XJaLXXnrspb5ShBkRjp4CP364Qc0SLmQorVs7PQL3Kp8v-vto95qjVNRQXzDDXs1OMA5_fa0fkNoHKgiVoMyb8uZ4rR_FMiIV2cHfxCcAAuV8m6b2DqeB1IBLDrdo46ATMsWpUpSbtDQcj1Uy1U0V_7PbLJfP49BBM8k8Ahiz_ruF8Bo6BLrv-l4KCzYZ4CsE9yN3vqT4IJAAMHuqiy038ms5z9Lhdth3SbgiYvxGxJZ&attredirects=0)
 
 J$shell-cdollar
 ==============
