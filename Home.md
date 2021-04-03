@@ -7,8 +7,6 @@ J$shell supports Obfuscuation, prevents code stealing. J$Shell p.l also comes wi
 Major advantages  of  JDollarshell-cdollar
 ============================================
 
-About  JDollarShell-cdollar concepts
-===================================
 =>has Beautiful attractive keywords
 =>used  in software development
 =>run and  compile at same  time
