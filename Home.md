@@ -4,6 +4,20 @@ Welcome to the Jdollarshell wiki!
 J$shell is a programming language invented by wilmix jemin at years 2014 to 2019 and it is used with writ technologies. ie) J$shell Project took place between Jan 2014 to Feb 2019...
 J$shell supports Obfuscuation, prevents code stealing. J$Shell p.l also comes with J$shell CWE-Editor. J$Shell p.l is invented in Gdollar p.l and Java. but J$ShellCWEEditor is invented in C#. J$Shell program also connect with Wnosql(*) Securable Database.
 
+Major advantages  of  JDollarshell-cdollar
+============================================
+
+About  JDollarShell-cdollar concepts
+===================================
+=>has Beautiful attractive keywords
+=>used  in software development
+=>run and  compile at same  time
+=>intermediate  code  .C$ is used.
+=>J$shell-cdollar  has advanced concepts..
+=>Graphics  quality is best one.
+=>It is used  for billing, datastructures creation and used  for forms creation
+=>used  with wnosql db.
+
 SYNTAX for J$Shell 
 ==================
 
